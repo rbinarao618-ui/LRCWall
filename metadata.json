@@ -1,0 +1,6 @@
+{
+  "name": "LyricWall",
+  "description": "Fetch synchronized lyrics and turn them into a touch-reactive live wallpaper or touch-through overlay over other live wallpapers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

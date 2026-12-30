@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">LyricWall</string>
+    <string name="wallpaper_label">LyricWall Live Lyrics</string>
+    <string name="wallpaper_description">Synchronized lyrics rendered over touch-reactive live backgrounds inspired by classic Android live wallpapers.</string>
+    <string name="notification_listener_label">LyricWall Now Playing Sync</string>
+    <string name="overlay_channel_name">LyricWall Overlay</string>
+    <string name="overlay_channel_desc">Keeps the touch-through lyrics overlay active over your live wallpaper.</string>
+    <string name="overlay_notification_title">Lyrics overlay active</string>
+    <string name="overlay_notification_text">Touches pass through directly to your live wallpaper underneath.</string>
+    <string name="overlay_action_stop">Stop</string>
+
+    <string name="nav_studio">Studio</string>
+    <string name="nav_lyrics">Lyrics</string>
+    <string name="nav_walls">Walls</string>
+    <string name="nav_style">Style</string>
+
+    <string name="action_set_live_wallpaper">Set Live Wallpaper</string>
+    <string name="action_start_overlay">Start Overlay</string>
+    <string name="action_stop_overlay">Stop Overlay</string>
+    <string name="action_launch_wallpaper">Launch &amp; Set</string>
+    <string name="action_layer_lyrics">Layer Lyrics</string>
+    <string name="action_grant_overlay">Enable Overlay</string>
+    <string name="action_grant_media">Allow Media Sync</string>
+    <string name="action_pick_photo">Pick Photo</string>
+    <string name="action_add_custom_lrc">Add LRC</string>
+    <string name="action_search_lyrics">Search Lyrics</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_pin_to_wall">Use on Wallpaper</string>
+    <string name="action_refresh_lyrics">Refresh</string>
+
+    <string name="studio_tagline">Touch the stage to test ripples, sparks &amp; beams</string>
+    <string name="mode_builtin">Built-in Live Wall</string>
+    <string name="mode_overlay">Overlay on Any Wall</string>
+    <string name="overlay_explanation">Android runs one system live wallpaper at a time. To keep REAndroid or another live wallpaper touchable underneath, LyricWall floats lyrics with full touch pass-through.</string>
+    <string name="walls_external_empty">No third-party live wallpapers found on this device. Install REAndroid Live Wallpaper or similar apps to layer lyrics over them, or use a built-in touchable scene below.</string>
+    <string name="lyrics_search_hint">Song, artist, or ISRC (e.g. USUG12403425)…</string>
+    <string name="lyrics_empty_saved">No cached lyrics yet. Search LRC.RED or LRCLIB above, or paste LRC / TTML.</string>
+    <string name="error_no_lyrics_found">No lyrics found for this query.</string>
+    <string name="error_network_unavailable">Could not reach lyrics providers. Check your connection and try again.</string>
+    <string name="overlay_permission_missing">Allow \"Display over other apps\" so lyrics can float transparently over your live wallpaper.</string>
+    <string name="action_save_brat_card">Save Card</string>
+</resources>
